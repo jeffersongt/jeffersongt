@@ -6,6 +6,7 @@
 
 <br />
 I build web & mobile products end-to-end — and I put AI to work wherever it actually saves time.
+
 <br />
 
 [![Website](https://img.shields.io/badge/lunify.fr-0A0A0B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.lunify.fr)
