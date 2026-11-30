@@ -21,7 +21,7 @@ I build web & mobile products end-to-end — and I put AI to work wherever it ac
 ## 🧑‍💻 About me
 
 - 🏢 Running **[Lunify](https://www.lunify.fr)** — a dev studio building web apps, mobile apps and internal tools for SMBs
-- 🛡 CTO at **ConformEasy** — compliance software powered by in-house AI built on Claude
+- 🛡 CTO at **[ConformEasy](https://www.conformeasy.fr)** — compliance software powered by in-house AI built on Claude
 - 📡 Building **[Skoup](https://skoup.ai)** — helping brands get visible in AI search
 - 🎧 DJ on the side — which is how [**SoundDL**](https://github.com/jeffersongt/sound-dl) was born
 - 💬 Open to freelance missions and product collaborations — [let's talk](https://www.linkedin.com/in/jefferson-guiot-23327b173/)
