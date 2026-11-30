@@ -2,12 +2,10 @@
 
 # Hi, I'm Jefferson 👋
 
-**Full-stack developer & founder, based in Paris 🇫🇷**
+**Full-stack developer · Product builder · Founder based in Paris 🇫🇷**
 
-Co-founder & CEO of [**Lunify**](https://www.lunify.fr) · CTO of **ConformEasy**
 <br />
 I build web & mobile products end-to-end — and I put AI to work wherever it actually saves time.
-
 <br />
 
 [![Website](https://img.shields.io/badge/lunify.fr-0A0A0B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.lunify.fr)
