@@ -13,7 +13,6 @@ I build web & mobile products end-to-end — and I put AI to work wherever it ac
 [![Website](https://img.shields.io/badge/lunify.fr-0A0A0B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.lunify.fr)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jefferson-guiot-23327b173/)
 [![Malt](https://img.shields.io/badge/Hire_me_on_Malt-FC5757?style=for-the-badge&logoColor=white)](https://www.malt.fr/profile/jeffersonguiot1)
--->
 
 </div>
 
