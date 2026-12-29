@@ -20,14 +20,14 @@ I turn prototypes and client needs into production-ready software.
 
 ## 🧑‍💻 About me
 
-- 🛡 CTO at **[ConformEasy](https://www.conformeasy.fr)** — compliance and CRM software used by 100+ wealth management firms: KYC and AML checks, automated regulatory documents, e-signature, an AI assistant, client portal, bulk actions and multi-firm reporting
+- 🛡 CTO at **[ConformEasy](https://www.conformeasy.fr)** : compliance and CRM software used by 100+ wealth management firms: KYC and AML checks, automated regulatory documents, e-signature, an AI assistant, client portal, bulk actions and multi-firm reporting
 - 🏢 Co-founded **[Lunify](https://www.lunify.fr)** (2023–2026), a studio building custom software for SMEs and startups. I handled my projects as both developer and project manager, from first scoping to production:
   - **[HerVé](https://www.lunify.fr/en/projects/herve-desktop)**: a multi-tenant medical SaaS connected to Doctolib, Stripe Terminal and the French health card, with per-user permissions and a built-in assistant
   - **[Bye Bye Bogey](https://www.lunify.fr/en/projects/bye-bye-bogey)**: an iOS golf app in React Native, live on the App Store, with 19,000+ courses, hole-by-hole scoring and detailed statistics
   - Others: [HerVé Mobile](https://www.lunify.fr/en/projects/herve-mobile) (React Native, iOS and Android, tap-to-pay), [SLERV](https://www.lunify.fr/en/projects/slerv), Coozu, plus ERPs, CRMs and internal tools
-- 📡 Building **[Skoup](https://skoup.ai)** — a SaaS that measures how a brand's products appear in AI answers, with a public API and webhooks
-- 🎧 DJ on the side — which is how [**SoundDL**](https://github.com/jeffersongt/sound-dl) was born
-- 💬 Open to new projects, remote or on site — [let's talk](https://www.linkedin.com/in/jefferson-guiot)
+- 📡 Building **[Skoup](https://skoup.ai)** : a SaaS that measures how a brand's products appear in AI answers, with a public API and webhooks
+- 🎧 DJ on the side which is how [**SoundDL**](https://github.com/jeffersongt/sound-dl) was born
+- 💬 Open to new projects, remote or on site : [let's talk](https://www.linkedin.com/in/jefferson-guiot)
 
 <br />
 
