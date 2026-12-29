@@ -20,7 +20,7 @@ I turn prototypes and client needs into production-ready software.
 
 ## 🧑‍💻 About me
 
-- 🛡 CTO at **[ConformEasy](https://www.conformeasy.fr)** — compliance software for wealth management firms
+- 🛡 CTO at **[ConformEasy](https://www.conformeasy.fr)** — a complete compliance copilot and CRM used by 100+ wealth management firms: KYC and AML checks, automated regulatory documents, e-signature, an AI assistant, and many more features, from client portal to multi-firm reporting
 - 🏢 Co-founded **[Lunify](https://www.lunify.fr)** (2023–2026), a studio building custom software for SMEs and startups. High-ownership projects, handled as both developer and project manager from first scoping to production:
   - **[HerVé](https://www.lunify.fr/en/projects/herve-desktop)**: a multi-tenant medical SaaS connected to Doctolib, Stripe Terminal and the French health card, with per-user permissions and a built-in assistant
   - **[Bye Bye Bogey](https://www.lunify.fr/en/projects/bye-bye-bogey)**: an iOS golf app in React Native, live on the App Store, with 19,000+ courses, hole-by-hole scoring and detailed statistics
@@ -43,7 +43,7 @@ I turn prototypes and client needs into production-ready software.
 <br />
 **Desktop** — Tauri + Rust
 <br />
-**AI** — LLM integration and MCP, when it's actually useful
+**AI** — AI assistants in production, Claude API, MCP
 
 <br />
 
