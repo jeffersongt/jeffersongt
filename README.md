@@ -37,13 +37,13 @@ I turn prototypes and client needs into production-ready software.
   <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,php,laravel,postgres,docker,tailwind,vite,rust,tauri&perline=13" alt="Tech stack" />
 </p>
 
-**Web** — TypeScript, React, Next.js, Node.js, Laravel, PostgreSQL, Tailwind
+**Web** : TypeScript, React, Next.js, Node.js, Laravel, PostgreSQL, Tailwind
 <br />
-**Mobile** — React Native
+**Mobile** : React Native
 <br />
-**Desktop** — Tauri + Rust
+**Desktop** : Tauri + Rust
 <br />
-**AI** — AI assistants in production, Claude API, MCP
+**AI** : AI assistants in production, Claude API, MCP
 
 <br />
 
