@@ -2,16 +2,16 @@
 
 # Hi, I'm Jefferson 👋
 
-**Full-stack developer · Product builder · Founder based in Paris 🇫🇷**
+**Full-stack developer · Product builder**
 
 <br />
-I build web & mobile products end-to-end — and I put AI to work wherever it actually saves time.
+I turn prototypes and client needs into production-ready software.
 
 <br />
 <br />
 
-[![Website](https://img.shields.io/badge/lunify.fr-0A0A0B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.lunify.fr)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jefferson-guiot-23327b173/)
+[![CV](https://img.shields.io/badge/My_CV-0A0A0B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://cv.jefferson-guiot.fr)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jefferson-guiot)
 [![Malt](https://img.shields.io/badge/Hire_me_on_Malt-FC5757?style=for-the-badge&logoColor=white)](https://www.malt.fr/profile/jeffersonguiot1)
 
 </div>
@@ -20,27 +20,30 @@ I build web & mobile products end-to-end — and I put AI to work wherever it ac
 
 ## 🧑‍💻 About me
 
-- 🏢 Running **[Lunify](https://www.lunify.fr)** — a dev studio building web apps, mobile apps and internal tools for SMBs
-- 🛡 CTO at **[ConformEasy](https://www.conformeasy.fr)** — compliance software powered by in-house AI built on Claude
-- 📡 Building **[Skoup](https://skoup.ai)** — helping brands get visible in AI search
+- 🛡 CTO at **[ConformEasy](https://www.conformeasy.fr)** — compliance software for wealth management firms
+- 🏢 Co-founded **[Lunify](https://www.lunify.fr)** (2023–2026), a studio building custom software for SMEs and startups. High-ownership projects, handled as both developer and project manager from first scoping to production:
+  - **[HerVé](https://www.lunify.fr/en/projects/herve-desktop)**: a multi-tenant medical SaaS connected to Doctolib, Stripe Terminal and the French health card, with per-user permissions and a built-in assistant
+  - **[Bye Bye Bogey](https://www.lunify.fr/en/projects/bye-bye-bogey)**: an iOS golf app in React Native, live on the App Store, with 19,000+ courses, hole-by-hole scoring and detailed statistics
+  - Others: [HerVé Mobile](https://www.lunify.fr/en/projects/herve-mobile) (React Native, iOS and Android, tap-to-pay), [SLERV](https://www.lunify.fr/en/projects/slerv), Coozu, plus ERPs, CRMs and internal tools
+- 📡 Building **[Skoup](https://skoup.ai)** — a SaaS that measures how a brand's products appear in AI answers, with a public API and webhooks
 - 🎧 DJ on the side — which is how [**SoundDL**](https://github.com/jeffersongt/sound-dl) was born
-- 💬 Open to freelance missions and product collaborations — [let's talk](https://www.linkedin.com/in/jefferson-guiot-23327b173/)
+- 💬 Open to new projects, remote or on site — [let's talk](https://www.linkedin.com/in/jefferson-guiot)
 
 <br />
 
 ## 🛠 Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,php,laravel,nodejs,react,tailwind,vite,rust,tauri&perline=10" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,php,laravel,postgres,docker,tailwind,vite,rust,tauri&perline=13" alt="Tech stack" />
 </p>
 
-**Web** — Laravel, Node.js, React, TypeScript, Tailwind
+**Web** — TypeScript, React, Next.js, Node.js, Laravel, PostgreSQL, Tailwind
 <br />
 **Mobile** — React Native
 <br />
 **Desktop** — Tauri + Rust
 <br />
-**AI** — LLM integration, agents & automation
+**AI** — LLM integration and MCP, when it's actually useful
 
 <br />
 
@@ -56,6 +59,8 @@ I build web & mobile products end-to-end — and I put AI to work wherever it ac
 ### [SoundDL](https://github.com/jeffersongt/sound-dl)
 
 A macOS desktop app for DJs: import a tracklist (Spotify URL, CSV…), match tracks on YouTube & SoundCloud, download them as tagged MP3 320 and drop them straight into Rekordbox.
+
+**What's next:** growing it into a full set-building assistant, integrated with Rekordbox and your own music library.
 
 ![Tauri](https://img.shields.io/badge/Tauri_2-24C8DB?style=flat-square&logo=tauri&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
